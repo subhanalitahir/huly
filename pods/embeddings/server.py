@@ -7,6 +7,8 @@ import argparse
 
 import traceback
 
+import utils.transport
+import utils.session
 def toArray(emb):
   return [v.item() for v in emb]
 
